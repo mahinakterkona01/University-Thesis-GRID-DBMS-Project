@@ -75,7 +75,6 @@ The database connection in `config.php` tries MySQL port 3306 first and then 330
 
 ## Project Structure
 
-
 thesis_grid/
 ├── config.php          database connection
 ├── options.php         status lists and badge helper
@@ -93,3 +92,4 @@ thesis_grid/
 ├── progress_*.php      progress add, edit, delete, form
 ├── database.sql        full database
 └── update_2.sql        tables added in update 2
+
