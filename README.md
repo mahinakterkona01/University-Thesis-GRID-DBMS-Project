@@ -10,7 +10,7 @@ A simple web-based system to manage students, teachers and thesis work in a univ
 | Sohanul Haque Rana | 41250102694 |
 | Israt Jahan | 41250102729 |
 
-Course: Database Management System Lab (CSE2366)
+Course: Database Management System Lab (CSE2367)
 
 University: Northern University Bangladesh
 
