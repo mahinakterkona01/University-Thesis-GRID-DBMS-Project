@@ -23,9 +23,8 @@ In many universities, student and teacher information for thesis work is kept in
 ## Technologies Used
 
 - PHP (mysqli)
-- HTML and CSS
-- MySQL (phpMyAdmin)
-- XAMPP
+- HTML 
+- MySQL 
 
 ## Database Tables
 
