@@ -73,3 +73,22 @@ If the first update is already running, import only `update_2.sql`. It keeps the
 The database connection in `config.php` tries MySQL port 3306 first and then 3307, so it works on both common XAMPP setups.
 
 ## Project Structure
+
+
+thesis_grid/
+├── config.php          database connection
+├── options.php         status lists and badge helper
+├── header.php          page header and menu
+├── footer.php          page footer
+├── style.css           styling
+├── index.php           dashboard
+├── students.php        student list
+├── student_*.php       student add, edit, delete, form
+├── teachers.php        teacher list
+├── teacher_*.php       teacher add, edit, delete, form
+├── thesis.php          thesis list (join)
+├── thesis_*.php        thesis add, edit, delete, form
+├── progress.php        progress list (join)
+├── progress_*.php      progress add, edit, delete, form
+├── database.sql        full database
+└── update_2.sql        tables added in update 2
