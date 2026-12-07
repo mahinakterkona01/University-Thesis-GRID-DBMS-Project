@@ -14,9 +14,11 @@ if ($q != "") {
 }
 
 $message = "";
+$message_type = "success";
 if (isset($_GET["msg"])) {
     if ($_GET["msg"] == "added") { $message = "Student added successfully."; }
     if ($_GET["msg"] == "updated") { $message = "Student updated successfully."; }
+    if ($_GET["msg"] == "linked") { $message = "This student has a thesis, so it cannot be deleted. Delete or change the thesis first."; $message_type = "error"; }
     if ($_GET["msg"] == "deleted") { $message = "Student deleted successfully."; }
 }
 
@@ -25,7 +27,7 @@ include "header.php";
 <div class="card">
     <h2>Students</h2>
     <?php if ($message != "") { ?>
-        <div class="alert alert-success"><?php echo $message; ?></div>
+        <div class="alert alert-<?php echo $message_type; ?>"><?php echo $message; ?></div>
     <?php } ?>
     <div class="top-bar">
         <form class="search-form" method="get" action="students.php">

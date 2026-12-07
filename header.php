@@ -13,6 +13,8 @@
         <a href="index.php">Home</a>
         <a href="students.php">Students</a>
         <a href="teachers.php">Teachers</a>
+        <a href="thesis.php">Thesis</a>
+        <a href="progress.php">Progress</a>
     </div>
 </div>
 <div class="container">
