@@ -11,7 +11,9 @@ A simple web-based system to manage students, teachers and thesis work in a univ
 | Israt Jahan | 41250102729 |
 
 Course: Database Management System Lab (CSE2366)
+
 University: Northern University Bangladesh
+
 Section: 6C
 
 ## About the Project
