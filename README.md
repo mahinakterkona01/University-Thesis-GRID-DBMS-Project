@@ -7,7 +7,7 @@ A simple web-based system to manage students, teachers and thesis work in a univ
 | Name | Student ID |
 |---|---|
 | Mahin Akter Kona | 41250102723 |
-| Sohanul Haque Rana | 4125010269 |
+| Sohanul Haque Rana | 41250102694 |
 | Israt Jahan | 412510102729 |
 
 Course: Database Management System Lab (CSE 2366)
