@@ -1,6 +1,6 @@
 # University Thesis GRID
 
-A simple web-based system to manage students, teachers and thesis work in a university. This is our DBMS lab project (CSE 2366) at Northern University Bangladesh.
+A simple web-based system to manage students, teachers and thesis work in a university. This is our DBMS lab project (CSE 2367) at Northern University Bangladesh.
 
 ## Team Thesis Tech
 
