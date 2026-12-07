@@ -111,10 +111,6 @@ erDiagram
 3. Open `http://localhost/phpmyadmin` and import `database.sql`
 4. Open `http://localhost/thesis_grid/` in the browser
 
-If the first update is already running, import only `update_2.sql`. It keeps the existing students and teachers data.
-
-The database connection in `config.php` tries MySQL port 3306 first and then 3307, so it works on both common XAMPP setups.
-
 ## Project Structure
 
 thesis_grid/
