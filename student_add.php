@@ -27,16 +27,9 @@ $semester = trim($_POST["semester"] ?? "");
         } else {
             $stmt = mysqli_prepare($conn, "INSERT INTO students (name, university_id, email, phone, department, semester) VALUES (?, ?, ?, ?, ?, ?)");
             mysqli_stmt_bind_param($stmt, "sssssi", $name, $university_id, $email, $phone, $department, $semester);
-            try {
-    if (mysqli_stmt_execute($stmt)) {
-        header("Location: students.php?msg=added");
-        exit;
-    } else {
-        $error = "Unable to add student.";
-    }
-} catch (mysqli_sql_exception $e) {
-    $error = "Unable to add student.";
-}
+            mysqli_stmt_execute($stmt);
+header("Location: students.php?msg=added");
+exit;
         }
     }
 }
