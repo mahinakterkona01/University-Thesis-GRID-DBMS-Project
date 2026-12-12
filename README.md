@@ -114,6 +114,7 @@ thesis_grid/
 ├── progress_*.php      progress add, edit, delete, form
 ├── database.sql        full database
 └── update_2.sql        tables added in update 2
+└── update_2.sql     tables added in update 2
 
 ## ER Diagram
 
