@@ -4,8 +4,8 @@
 <form method="post">
     <div class="form-group">
         <label>Thesis Title</label>
-        <input type="text" name="title" value="<?php echo e($title); ?>">
-    </div>
+        <input type="text" name="title" value="<?php echo e($title); ?>" placeholder="Enter thesis title" required>
+    </dinputiv>
     <div class="form-group">
         <label>Student</label>
         <select name="student_id">
