@@ -8,7 +8,7 @@
     </dinputiv>
     <div class="form-group">
         <label>Student</label>
-        <select name="student_id">
+        <select name="student_id" required>
             <option value="">Select student</option>
             <?php while ($s = mysqli_fetch_assoc($students_list)) { ?>
                 <option value="<?php echo $s["student_id"]; ?>" <?php if ($student_id == $s["student_id"]) { echo "selected"; } ?>><?php echo e($s["name"]); ?> (<?php echo e($s["university_id"]); ?>)</option>
