@@ -115,3 +115,9 @@ thesis_grid/
 ├── database.sql        full database
 └── update_2.sql        tables added in update 2
 
+## ER Diagram
+
+The ER diagram represents the relationships between Students, Teachers, Thesis, and Thesis Progress.
+
+![ER Diagram](ER_Diagram.jpeg)
+
