@@ -45,6 +45,22 @@ In many universities, student and teacher information for thesis work is kept in
 | thesis | Thesis title, student, supervisor, status and submit date |
 | thesis_progress | Progress steps of each thesis (milestone, status, due date) |
 
+
+## Database Keys
+
+### Primary Keys
+- students: student_id
+- teachers: teacher_id
+- thesis: thesis_id
+- thesis_progress: progress_id
+
+### Foreign Keys
+- thesis.student_id references students.student_id
+- thesis.teacher_id references teachers.teacher_id
+- thesis_progress.thesis_id references thesis.thesis_id
+
+Primary keys uniquely identify each record, while foreign keys maintain relationships and data integrity between tables.
+
 ## Relationships
 
 - One student can write many thesis (students 1 : N thesis)
