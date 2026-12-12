@@ -16,7 +16,7 @@ if ($q != "") {
     // Retrieve all students when no search keyword is given
     $result = mysqli_query($conn, "SELECT * FROM students ORDER BY student_id DESC");
 }
-
+// Handle messages for add, update and delete operations
 $message = "";
 $message_type = "success";
 if (isset($_GET["msg"])) {
