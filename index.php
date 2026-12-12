@@ -1,4 +1,5 @@
 <?php
+// Load database connection and helper functions
 include "config.php";
 include "options.php";
 
