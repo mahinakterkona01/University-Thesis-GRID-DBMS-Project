@@ -1,6 +1,7 @@
 <?php
 include "config.php";
 
+// Get the search keyword from the URL
 $q = isset($_GET["q"]) ? trim($_GET["q"]) : "";
 
 if ($q != "") {
