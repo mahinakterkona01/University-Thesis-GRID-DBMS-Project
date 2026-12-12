@@ -20,6 +20,16 @@ Section: 6C
 
 In many universities, student and teacher information for thesis work is kept in separate files and papers, which makes it hard to search and easy to lose. University Thesis GRID solves this problem with a simple web system where students, teachers, thesis topics and thesis progress are stored in one database and managed from one place.
 
+
+## Project Objectives
+
+- Manage student and teacher information.
+- Store thesis records in a central database.
+- Track thesis progress and deadlines.
+- Reduce manual paperwork.
+- Maintain relationships between database tables.
+- Make thesis information easy to search and update.
+
 ## Technologies Used
 
 - PHP (mysqli)
