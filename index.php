@@ -10,6 +10,8 @@ $teachers = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS total FRO
 $thesis = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS total FROM thesis"));
 $progress = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS total FROM thesis_progress"));
 
+// Retrieve the five latest thesis records
+// Join student and teacher tables to display their names
 $recent = mysqli_query($conn, "SELECT thesis.title, thesis.status, students.name AS student_name, teachers.name AS teacher_name
     FROM thesis
     JOIN students ON thesis.student_id = students.student_id
