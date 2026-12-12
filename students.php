@@ -13,6 +13,7 @@ if ($q != "") {
     mysqli_stmt_execute($stmt);
     $result = mysqli_stmt_get_result($stmt);
 } else {
+    // Retrieve all students when no search keyword is given
     $result = mysqli_query($conn, "SELECT * FROM students ORDER BY student_id DESC");
 }
 
