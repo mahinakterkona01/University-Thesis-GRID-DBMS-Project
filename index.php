@@ -3,6 +3,8 @@
 include "config.php";
 include "options.php";
 
+// Count total students, teachers, thesis and progress records
+// These values are used in the dashboard statistics
 $students = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS total FROM students"));
 $teachers = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS total FROM teachers"));
 $thesis = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS total FROM thesis"));
