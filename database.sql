@@ -79,3 +79,17 @@ INSERT INTO thesis_progress (thesis_id, milestone, status, due_date)
 SELECT thesis_id, 'Proposal Submission', 'Pending', '2026-12-20' FROM thesis WHERE title = 'Smart Library Management System';
 INSERT INTO thesis_progress (thesis_id, milestone, status, due_date)
 SELECT thesis_id, 'Final Report', 'Done', '2026-11-30' FROM thesis WHERE title = 'IoT Based Smart Home Automation';
+
+CREATE OR REPLACE VIEW thesis_details AS
+SELECT thesis.thesis_id, thesis.title,
+       students.name AS student_name,
+       teachers.name AS supervisor_name,
+       thesis.status, thesis.submit_date
+FROM thesis
+JOIN students ON thesis.student_id = students.student_id
+JOIN teachers ON thesis.teacher_id = teachers.teacher_id;
+
+SELECT thesis.title, students.name AS student, teachers.name AS supervisor
+FROM thesis
+JOIN students ON thesis.student_id = students.student_id
+JOIN teachers ON thesis.teacher_id = teachers.teacher_id;
