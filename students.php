@@ -4,6 +4,8 @@ include "config.php";
 // Get the search keyword from the URL
 $q = isset($_GET["q"]) ? trim($_GET["q"]) : "";
 
+// Search students by name or university ID
+// Use a prepared statement for safe searching
 if ($q != "") {
     $like = "%" . $q . "%";
     $stmt = mysqli_prepare($conn, "SELECT * FROM students WHERE name LIKE ? OR university_id LIKE ? ORDER BY student_id DESC");
