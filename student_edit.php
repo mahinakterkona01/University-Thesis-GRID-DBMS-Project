@@ -27,12 +27,12 @@ $department = $student["department"];
 $semester = $student["semester"];
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $name = trim($_POST["name"]);
-    $university_id = trim($_POST["university_id"]);
-    $email = trim($_POST["email"]);
-    $phone = trim($_POST["phone"]);
-    $department = $_POST["department"];
-    $semester = $_POST["semester"];
+   $name = trim($_POST["name"] ?? "");
+$university_id = trim($_POST["university_id"] ?? "");
+$email = trim($_POST["email"] ?? "");
+$phone = trim($_POST["phone"] ?? "");
+$department = $_POST["department"] ?? "";
+$semester = $_POST["semester"] ?? "";
 
     if ($name == "" || $university_id == "" || $email == "" || $department == "" || $semester == "") {
         $error = "Please fill in all the required fields.";
