@@ -121,4 +121,12 @@ thesis_grid/
 The ER diagram represents the relationships between Students, Teachers, Thesis, and Thesis Progress.
 
 ![ER Diagram](ER_Diagram.jpeg)
+## Future Improvements
+
+- Role-based login for students and teachers.
+- Automatic thesis deadline reminders.
+- Thesis document upload and download.
+- Supervisor feedback and evaluation.
+- Thesis progress report generation.
+- Advanced search and filtering.
 
